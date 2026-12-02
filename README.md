@@ -4,7 +4,7 @@
   <img src="https://gifcity.carrd.co/assets/images/gallery01/daa2513e.gif?v=3fc8f5cd">
    <br/> IDC ABOUT DISCOURSE+DRAMA KEEP ME OUTTA IT. LET’S PLAY :3€ 
  <br/> I IGNORE/BLOCK WHOEVER. I SOMETIMES HAVE PUBLIC CHAT BUBBLES **OFF** <br/>
- <br/> DNI SYSTEMS, IRLS, FANDOMS
+ <br/> I DO NOT BEFRIEND SYSTEMS, IRLS, FANDOMS
  
 </p>
 <br/> 
