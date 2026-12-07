@@ -4,7 +4,6 @@
   <img src="https://gifcity.carrd.co/assets/images/gallery01/daa2513e.gif?v=3fc8f5cd">
    <br/> IDC ABOUT DISCOURSE+DRAMA KEEP ME OUTTA IT. LET’S PLAY :3€ 
  <br/> I IGNORE/BLOCK WHOEVER. I SOMETIMES HAVE PUBLIC CHAT BUBBLES **OFF** <br/>
- <br/> I DONT CARE WHO INTERACTS, BUT I WILL NOT ADD YOU. IM NOT LOOKIN FOR FRIENDS
  
 </p>
 <br/> 
