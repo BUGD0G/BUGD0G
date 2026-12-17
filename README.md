@@ -3,7 +3,7 @@
  I WILL GUT U LIKE FISH
   <img src="https://gifcity.carrd.co/assets/images/gallery01/daa2513e.gif?v=3fc8f5cd">
    <br/> IDC ABOUT DISCOURSE+DRAMA KEEP ME OUTTA IT.
- <br/> I IGNORE/BLOCK MOST PPL. I SOMETIMES HAVE PUBLIC CHAT BUBBLES **OFF** <br/>
+ <br/> I IGNORE/BLOCK MOST PPL. I SOMETIMES HAVE PUBLIC CHAT BUBBLES **OFF** <br/> I MOSTLY JUST COMPLIMENT PEOPLES PONIES. <br/>
  
 </p>
 <br/> 
