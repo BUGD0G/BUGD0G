@@ -4,6 +4,7 @@
   <img src="https://gifcity.carrd.co/assets/images/gallery01/daa2513e.gif?v=3fc8f5cd">
    <br/> IDC ABOUT DISCOURSE+DRAMA KEEP ME OUTTA IT.
  <br/> I IGNORE/BLOCK MOST PPL. <br/> I MOSTLY JUST COMPLIMENT PEOPLES PONIES OR DICK AROUND. <br/>
+ IF U COPY ME IM GONNA RAPE U SO IF U COPY ME IMMA JUST ASSUME I CAN RAPE U <br/>
  
 </p>
 <br/> 
