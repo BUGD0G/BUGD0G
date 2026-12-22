@@ -1,9 +1,9 @@
 <p align="center">
  <img src="https://i.imgur.com/RM7kLi8.png" width="300"> <br/>
  I WILL GUT U LIKE FISH
-  <img src="https://gifcity.carrd.co/assets/images/gallery01/daa2513e.gif?v=3fc8f5cd"> SYSTEMS DNI THX!
+  <img src="https://gifcity.carrd.co/assets/images/gallery01/daa2513e.gif?v=3fc8f5cd">
    <br/> IDC ABOUT DISCOURSE+DRAMA KEEP ME OUTTA IT.
- <br/> I IGNORE/BLOCK MOST PPL. I SOMETIMES HAVE PUBLIC CHAT BUBBLES **OFF** <br/> I MOSTLY JUST COMPLIMENT PEOPLES PONIES. IM BAD AT CONVO. <br/>
+ <br/> I IGNORE/BLOCK MOST PPL. NOT RLY HERE FOR NEW FRIENDS. <br/> I MOSTLY JUST COMPLIMENT PEOPLES PONIES OR FUCK WITH PPL. U R FREE TO BLOCK ME. <br/>
  
 </p>
 <br/> 
